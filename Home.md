@@ -1,0 +1,1 @@
+Hello and welcome to the Group2SaaS wiki! The webpage was created with help from ChatGPT. We asked it to turn it into something similar to the Google Cloud code labs so we could follow it similarly to that. I hope this is fine. 
